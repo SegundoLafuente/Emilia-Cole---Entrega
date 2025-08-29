@@ -1,0 +1,88 @@
+ul{
+    text-decoration: none;
+    font-family: Open Sans;
+    list-style: none;
+    padding: 20px;
+    font-weight: lighter;
+}
+a{
+    text-decoration: none;
+    color:burlywood;
+}
+.home{
+    background-image: url(../imgs/home.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 75%;
+    background-position: right;
+}
+.h2_home{
+    margin: 120px 0px;
+    font-family: Work Sans;
+    font-weight: normal;
+}
+h1{
+    background-color: rgba(255, 255, 255, 0.3);
+    font-family: Raleway;
+    font-size: 73px;
+}
+.about{
+    background-image: url(../imgs/about.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 75%;
+    background-position: right;
+}
+.h2_about{
+    margin: 45px 0px;
+    font-weight: normal;
+    font-family: Work Sans;
+}
+h3{
+    background-color: rgba(255, 255, 255, 0.3);
+    color: darkcyan;
+    font-family: Open Sans;
+    font-size: 30px;
+    font-weight: normal;
+}
+p{
+    font-weight: normal;
+    font-family: Open Sans;
+    color: darkcyan;
+    font-size: 16px;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+.h2_music{
+    font-family: Open Sans;
+    font-weight: bold;
+    margin: 0px;
+    font-size: 20px;
+}
+.h2_music2{
+    font-weight: bold;
+    font-family: RaleWay;
+}
+.h2_contact{
+    font-family: Open Sans;
+    margin: 5px;
+    font-weight: bold;
+    font-size: 30px;
+}
+.h3_contact{
+    font-family: Open Sans;
+    font-size: 20px;
+    font-weight: normal;
+    color: darkcyan;
+}
+.email{
+    font-family: Open Sans;
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+}
+.email a{
+    font-family: Open Sans;
+    font-size: 15px;
+    font-weight: lighter;
+    color: black;
+}
